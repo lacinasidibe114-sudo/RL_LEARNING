@@ -1,0 +1,63 @@
+--- git commit ---
+4df6560e187f2cc66685b41b21b259f4485d0c22
+
+
+--- git status ---
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/agents/rsl_rl_ppo_cfg.py
+	modified:   source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/cartpole_env_cfg.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/adapte_robot_existant _init.md
+	source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/adapte_robot_existant.md
+	source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/mon_cartpole.py
+	source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/reward_vs_envrobot.md
+
+no changes added to commit (use "git add" and/or "git commit -a") 
+
+
+--- git diff ---
+diff --git a/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/agents/rsl_rl_ppo_cfg.py b/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/agents/rsl_rl_ppo_cfg.py
+index 2a266a098..32dc79572 100644
+--- a/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/agents/rsl_rl_ppo_cfg.py
++++ b/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/agents/rsl_rl_ppo_cfg.py
+@@ -13,7 +13,7 @@ import isaaclab_tasks.manager_based.classic.cartpole.mdp.symmetry as symmetry
+ @configclass
+ class CartpolePPORunnerCfg(RslRlOnPolicyRunnerCfg):
+     num_steps_per_env = 16
+-    max_iterations = 150
++    max_iterations = 10000
+     save_interval = 50
+     experiment_name = "cartpole"
+     policy = RslRlPpoActorCriticCfg(
+diff --git a/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/cartpole_env_cfg.py b/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/cartpole_env_cfg.py
+index 788920af0..146bbdd76 100644
+--- a/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/cartpole_env_cfg.py
++++ b/source/isaaclab_tasks/isaaclab_tasks/manager_based/classic/cartpole/cartpole_env_cfg.py
+@@ -22,9 +22,9 @@ import isaaclab_tasks.manager_based.classic.cartpole.mdp as mdp
+ ##
+ # Pre-defined configs
+ ##
+-from isaaclab_assets.robots.cartpole import CARTPOLE_CFG  # isort:skip
+-
++#from isaaclab_assets.robots.cartpole import MY_CARTPOLE_CFG  # isort:skip
+ 
++from .mon_cartpole import MY_CARTPOLE_CFG  # isort:skip
+ ##
+ # Scene definition
+ ##
+@@ -41,7 +41,7 @@ class CartpoleSceneCfg(InteractiveSceneCfg):
+     )
+ 
+     # cartpole
+-    robot: ArticulationCfg = CARTPOLE_CFG.replace(prim_path="{ENV_REGEX_NS}/Robot")
++    robot: ArticulationCfg = MY_CARTPOLE_CFG.replace(prim_path="{ENV_REGEX_NS}/Robot")
+ 
+     # lights
+     dome_light = AssetBaseCfg(
