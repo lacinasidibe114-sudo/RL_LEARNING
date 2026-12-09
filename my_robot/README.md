@@ -13,6 +13,8 @@
 
 </div>
 
+> Partie **entraînement** du dépôt [RL_LEARNING](../README.md). Les résultats, le déploiement sous ROS 2 dans Gazebo et le démarrage complet sont dans le [README principal](../README.md).
+
 ## En bref
 
 Extension **Isaac Lab** pour entraîner par **apprentissage par renforcement** une politique de locomotion du quadrupède **Unitree Go2**. Le robot apprend à suivre une consigne de vitesse (linéaire et angulaire) sur sol plat puis sur terrain accidenté, avec l'algorithme **PPO** de RSL-RL et des milliers d'environnements simulés en parallèle sur GPU.
@@ -71,8 +73,8 @@ my_robot/
 Prérequis : [Isaac Lab](https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/index.html) installé (conda ou uv) et un GPU NVIDIA.
 
 ```bash
-git clone https://github.com/lacinasidibe114-sudo/my_robot.git
-cd my_robot
+git clone https://github.com/lacinasidibe114-sudo/RL_LEARNING.git
+cd RL_LEARNING/my_robot
 python -m pip install -e source/my_robot
 
 python scripts/list_envs.py                                         # vérifier l'enregistrement des tâches
@@ -97,6 +99,6 @@ Utilisez `FULL_PATH_TO_isaaclab.sh -p` à la place de `python` si Isaac Lab n'es
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
 
-<sub><b>Lacina Sidibé</b> · Élève-ingénieur Robotique &amp; IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
+<sub><b>Lacina Sidibé</b> · Étudiant ingénieur en Robotique, Cobotique et IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
 
 </div>

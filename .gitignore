@@ -1,0 +1,18 @@
+# Sorties d'entraînement et modèles (les checkpoints restent en local)
+outputs/
+*.pt
+*.pth
+
+# ROS 2 (colcon) : build/, install/ et log/ se régénèrent avec colcon build
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Éditeur
+.vscode/

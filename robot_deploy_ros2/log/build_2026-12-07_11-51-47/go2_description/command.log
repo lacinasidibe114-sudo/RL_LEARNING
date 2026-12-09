@@ -1,4 +1,0 @@
-Invoking command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description -- -j16 -l16
-Invoked command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description -- -j16 -l16
-Invoking command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description
-Invoked command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description

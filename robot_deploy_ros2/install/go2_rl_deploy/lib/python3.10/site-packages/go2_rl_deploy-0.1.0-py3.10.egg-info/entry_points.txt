@@ -1,4 +1,0 @@
-[console_scripts]
-go2_rl_policy = go2_rl_deploy.policy_node:main
-tracking_test = go2_rl_deploy.tracking_test:main
-
