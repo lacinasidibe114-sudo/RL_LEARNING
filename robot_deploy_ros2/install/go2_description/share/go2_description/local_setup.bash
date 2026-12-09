@@ -1,0 +1,1 @@
+/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description/ament_cmake_environment_hooks/local_setup.bash

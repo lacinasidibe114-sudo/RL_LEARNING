@@ -1,0 +1,18 @@
+# Dossiers de résultats et modèles
+outputs/
+*.pt
+*.pth
+
+# ROS 2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/

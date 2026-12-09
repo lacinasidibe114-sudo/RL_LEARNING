@@ -1,0 +1,47 @@
+running develop
+Removing /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2-rl-deploy.egg-link (link to .)
+running egg_info
+writing ../../build/go2_rl_deploy/go2_rl_deploy.egg-info/PKG-INFO
+writing dependency_links to ../../build/go2_rl_deploy/go2_rl_deploy.egg-info/dependency_links.txt
+writing entry points to ../../build/go2_rl_deploy/go2_rl_deploy.egg-info/entry_points.txt
+writing requirements to ../../build/go2_rl_deploy/go2_rl_deploy.egg-info/requires.txt
+writing top-level names to ../../build/go2_rl_deploy/go2_rl_deploy.egg-info/top_level.txt
+reading manifest file '../../build/go2_rl_deploy/go2_rl_deploy.egg-info/SOURCES.txt'
+writing manifest file '../../build/go2_rl_deploy/go2_rl_deploy.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build
+creating /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib
+creating /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy
+copying go2_rl_deploy/__init__.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy
+copying go2_rl_deploy/policy_node.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy
+copying go2_rl_deploy/tracking_test.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy
+running install
+running install_lib
+creating /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy
+copying /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy/__init__.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy
+copying /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy/policy_node.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy
+copying /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build/lib/go2_rl_deploy/tracking_test.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy
+byte-compiling /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy/policy_node.py to policy_node.cpython-310.pyc
+byte-compiling /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy/tracking_test.py to tracking_test.cpython-310.pyc
+running install_data
+copying resource/go2_rl_deploy -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/ament_index/resource_index/packages
+copying package.xml -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy
+copying launch/go2_rl_gazebo.launch.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/launch
+copying config/go2_rl_policy.yaml -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/config
+copying config/isaac_inertial.yaml -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/config
+copying config/go2_controllers.yaml -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/config
+copying urdf/go2_rl_gazebo.urdf.xacro -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/urdf
+copying worlds/flat.sdf -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/worlds
+copying rviz/go2_rl.rviz -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/rviz
+copying policy/policy.npz -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/policy
+copying policy/policy_meta.json -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/policy
+copying scripts/export_policy.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/scripts
+copying scripts/extract_isaac_inertia.py -> /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/share/go2_rl_deploy/scripts
+running install_egg_info
+Copying ../../build/go2_rl_deploy/go2_rl_deploy.egg-info to /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2_rl_deploy-0.1.0-py3.10.egg-info
+running install_scripts
+Installing go2_rl_policy script to /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/go2_rl_deploy
+Installing tracking_test script to /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/go2_rl_deploy
+writing list of installed files to '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/install.log'

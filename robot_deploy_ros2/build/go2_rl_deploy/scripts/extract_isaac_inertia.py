@@ -1,0 +1,1 @@
+/home/sidibe/RL_LEARNING/robot_deploy_ros2/src/go2_rl_deploy/scripts/extract_isaac_inertia.py

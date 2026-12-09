@@ -1,0 +1,18 @@
+[0.528s] Invoking command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy': AMENT_PREFIX_PATH=/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description PYTHONPATH=/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build --no-deps symlink_data
+[0.676s] running develop
+[0.767s] running egg_info
+[0.767s] writing go2_rl_deploy.egg-info/PKG-INFO
+[0.767s] writing dependency_links to go2_rl_deploy.egg-info/dependency_links.txt
+[0.767s] writing entry points to go2_rl_deploy.egg-info/entry_points.txt
+[0.767s] writing requirements to go2_rl_deploy.egg-info/requires.txt
+[0.767s] writing top-level names to go2_rl_deploy.egg-info/top_level.txt
+[0.768s] reading manifest file 'go2_rl_deploy.egg-info/SOURCES.txt'
+[0.769s] writing manifest file 'go2_rl_deploy.egg-info/SOURCES.txt'
+[0.769s] running build_ext
+[0.769s] Creating /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages/go2-rl-deploy.egg-link (link to .)
+[0.770s] Installing go2_rl_policy script to /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/go2_rl_deploy
+[0.770s] Installing tracking_test script to /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/go2_rl_deploy
+[0.770s] 
+[0.770s] Installed /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy
+[0.770s] running symlink_data
+[0.785s] Invoked command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy' returned '0': AMENT_PREFIX_PATH=/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description PYTHONPATH=/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_rl_deploy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_rl_deploy/build --no-deps symlink_data

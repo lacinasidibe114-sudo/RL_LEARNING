@@ -1,0 +1,49 @@
+[0.007s] Invoking command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sidibe/RL_LEARNING/robot_deploy_ros2/src/go2_description -DCMAKE_INSTALL_PREFIX=/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description
+[0.015s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.084s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.124s] -- Configuring done
+[0.125s] -- Generating done
+[0.130s] -- Build files have been written to: /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description
+[0.132s] Invoked command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sidibe/RL_LEARNING/robot_deploy_ros2/src/go2_description -DCMAKE_INSTALL_PREFIX=/home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description
+[0.133s] Invoking command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description -- -j16 -l16
+[0.159s] Invoked command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description -- -j16 -l16
+[0.166s] Invoking command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description
+[0.171s] -- Install configuration: ""
+[0.172s] -- Execute custom install script
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/urdf/Amended_collision_model.png
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/urdf/Normal_collision_model.png
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/urdf/go2_description.urdf
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/base.dae
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/calf.dae
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/calf_mirror.dae
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/foot.dae
+[0.172s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/hip.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/thigh.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/meshes/thigh_mirror.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/base.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/calf.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/calf_mirror.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/foot.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/hip.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/thigh.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/dae/thigh_mirror.dae
+[0.173s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/rviz/display.rviz
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/ament_index/resource_index/package_run_dependencies/go2_description
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/ament_index/resource_index/parent_prefix_path/go2_description
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/environment/ament_prefix_path.sh
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/environment/ament_prefix_path.dsv
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/environment/path.sh
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/environment/path.dsv
+[0.174s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/local_setup.bash
+[0.175s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/local_setup.sh
+[0.175s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/local_setup.zsh
+[0.175s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/local_setup.dsv
+[0.175s] -- Symlinking: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/package.dsv
+[0.181s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/ament_index/resource_index/packages/go2_description
+[0.181s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/cmake/go2_descriptionConfig.cmake
+[0.181s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/cmake/go2_descriptionConfig-version.cmake
+[0.181s] -- Up-to-date symlink: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/package.xml
+[0.181s] -- Up-to-date: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/launch
+[0.181s] -- Up-to-date: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/launch/display.launch.py
+[0.181s] -- Up-to-date: /home/sidibe/RL_LEARNING/robot_deploy_ros2/install/go2_description/share/go2_description/launch/__pycache__
+[0.182s] Invoked command in '/home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sidibe/RL_LEARNING/robot_deploy_ros2/build/go2_description
